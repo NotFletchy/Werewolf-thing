@@ -111,8 +111,11 @@
             
             while (validInput == false)
             {
-                TypeWriterEffect($"Please insert a name for P{i + 1}");
-                TypeWriterEffect("\bCurrent names:");
+                TypeWriterEffect($"""                
+                Please insert a name for P{i + 1}
+                Current names:
+                """);
+
 
                 //Show current assigned names
                 for (int j = 0; j < players.Length; j++)
@@ -154,11 +157,11 @@
 
             if (i == ratNum)
             {
-                TypeWriterEffect("You are the rat");
+                TypeWriterEffect("You are the rat, a mafia member who made a deal with the police to be free of all crimes by exposing your partners.");
             }
             else
             {
-                TypeWriterEffect("You are a mafia member");
+                TypeWriterEffect("You are a mafioso, a proud member of the familia. Find and vote out the rat before they destroy the mafia.");
             }
             RefreshTab();
         }
@@ -201,11 +204,9 @@
                         }
                     }
                     if (Valid == false)
-                    {
-
-                     
-                        
+                    {   
                         TypeWriterEffect("You need to choose someone who isn't in jail");
+                        RefreshTab();
                     }
                     
                 }
