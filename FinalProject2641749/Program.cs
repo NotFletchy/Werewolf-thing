@@ -1,5 +1,42 @@
 ﻿partial class Program
 {
+
+    static void TypeWriterEffect(string msg)
+    {
+        foreach (char c in msg)
+        {
+            Console.Write(c);
+            Thread.Sleep(16);
+        }
+        Console.WriteLine(""); //Separate messages that are being looped such as the players 
+    }
+    static void MainMenu()
+    {
+        string message = """
+        =====================================
+                ====================
+
+
+                    M A F I A
+        
+                    Start [ENTER]
+                    Quit  [Q]
+
+                ====================
+        =====================================
+
+        """;       
+
+        TypeWriterEffect(message);
+        
+
+        RefreshTab();
+
+    }
+
+
+
+
     static int PlayerCount()
     {
         bool validInput = false;
@@ -8,12 +45,12 @@
         while (validInput == false)
         {
 
-            Console.Write("Please input the number of players playing [4-10] : ");
+            TypeWriterEffect("Please input the number of players playing [4-10] : ");
             input = int.Parse(Console.ReadLine());
 
             if (input < 4 || input > 10)
             {
-                Console.WriteLine("Please select a number of players between 4 and 10");
+                TypeWriterEffect("Please select a number of players between 4 and 10");
                 RefreshTab();
             }
             else
@@ -74,13 +111,13 @@
             
             while (validInput == false)
             {
-                Console.WriteLine($"Please insert a name for P{i + 1}");
-                Console.WriteLine("Current names:");
+                TypeWriterEffect($"Please insert a name for P{i + 1}");
+                TypeWriterEffect("\bCurrent names:");
 
                 //Show current assigned names
                 for (int j = 0; j < players.Length; j++)
                 {
-                    Console.WriteLine($" {j + 1} - {players[j]}");
+                    TypeWriterEffect($" {j + 1} - {players[j]}");
                 }
                 input = Console.ReadLine();
 
@@ -89,14 +126,14 @@
                 {
                     if (input == p) //If the player has entered an already used name
                     {
-                        Console.WriteLine("\fThis name has already been used");
+                        TypeWriterEffect("\fThis name has already been used");
                         validInput = false;
                         RefreshTab();
                         break;
                     }
                     else if (input == "") // If they did not enter a name
                     {
-                        Console.WriteLine("Please input a username");
+                        TypeWriterEffect("Please input a username");
                         validInput = false;
                         RefreshTab();
                         break;
@@ -117,11 +154,11 @@
 
             if (i == ratNum)
             {
-                Console.WriteLine("You are the rat");
+                TypeWriterEffect("You are the rat");
             }
             else
             {
-                Console.WriteLine("You are a mafia member");
+                TypeWriterEffect("You are a mafia member");
             }
             RefreshTab();
         }
@@ -137,13 +174,13 @@
                 string ratName = pNames[i];
                 while (Valid == false)
                 {
-                    Console.WriteLine($"{pNames[i]}, who would you like to jail?");
-                    Console.WriteLine("Current names:");
+                    TypeWriterEffect($"{pNames[i]}, who would you like to jail?");
+                    TypeWriterEffect("\bCurrent names:");
                    
                     //Show current assigned names
                     for (int j = 0; j < pNames.Length; j++)
                     {
-                        Console.WriteLine($" {j + 1}. {pNames[j]} - jailed: {Jailed[j]}");
+                        TypeWriterEffect($" {j + 1}. {pNames[j]} - jailed: {Jailed[j]}");
                     }
 
                     string input = Console.ReadLine();
@@ -155,7 +192,7 @@
                             Jailed[j] = true;
                             Valid = true;
 
-                            Console.WriteLine($"{pNames[j]} was sent to prison!");
+                            TypeWriterEffect($"{pNames[j]} was sent to prison!");
                             
                             RefreshTab();
                             
@@ -165,16 +202,17 @@
                     }
                     if (Valid == false)
                     {
+
                      
                         
-                        Console.WriteLine("You need to choose someone who isn't in jail");
+                        TypeWriterEffect("You need to choose someone who isn't in jail");
                     }
                     
                 }
             }
             else 
             {
-                Console.WriteLine($"{pNames[i]} slept soundly throughout the night.");
+                TypeWriterEffect($"{pNames[i]} slept soundly throughout the night.");
                 RefreshTab();
             }
         }
@@ -190,19 +228,20 @@
 
 
 
-    static int ratAssigment(int numOfPlayers)
+    static int RatAssignment(int numOfPlayers)
     {
 
         int ratNumber;
 
-        ratNumber = new Random().Next(0, numOfPlayers - 1);
+        ratNumber = new Random().Next(0, numOfPlayers);
         return ratNumber;
     }
 
     static void Main()
     {
+        MainMenu();
         int numOfPlayers = PlayerCount();
-        int ratNum = ratAssigment(numOfPlayers);
+        int ratNum = RatAssignment(numOfPlayers);
         string[] playerList = Setup(numOfPlayers, ratNum);
         bool[] StatusList = PlayerStatus(numOfPlayers);
 
