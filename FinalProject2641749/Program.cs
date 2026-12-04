@@ -6,7 +6,7 @@
         foreach (char c in msg)
         {
             Console.Write(c);
-            Thread.Sleep(16);
+            Thread.Sleep(24);
         }
         Console.WriteLine(""); //Separate messages that are being looped such as the players 
     }
@@ -28,9 +28,20 @@
         """;       
 
         TypeWriterEffect(message);
-        
 
-        RefreshTab();
+        ConsoleKey input = Console.ReadKey().Key;
+
+        if (input == ConsoleKey.Q)
+        {
+            Environment.Exit(0);
+        } 
+        else if (input == ConsoleKey.Enter)
+        {
+          Console.Clear();  
+        }
+
+
+
 
     }
 
@@ -161,7 +172,7 @@
             }
             else
             {
-                TypeWriterEffect("You are a mafioso, a proud member of the familia. Find and vote out the rat before they destroy the mafia.");
+                TypeWriterEffect("You are a mafioso, a proud member of the familia. Find and vote out the rat.");
             }
             RefreshTab();
         }
@@ -223,7 +234,8 @@
 
     static void RefreshTab()
     {
-        Thread.Sleep(1000);
+        TypeWriterEffect("Press enter to continue");
+        while (Console.ReadKey().Key != ConsoleKey.Enter) {}
         Console.Clear();
     }
 

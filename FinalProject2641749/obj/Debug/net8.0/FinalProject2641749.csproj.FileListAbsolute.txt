@@ -15,7 +15,6 @@ C:\Users\2641749\OneDrive - John Abbott College\Classes\Programming 1\Semester 1
 C:\Users\karim\OneDrive\Documents\Final projects\Werewolf-thing\FinalProject2641749\bin\Debug\net8.0\FinalProject2641749.exe
 C:\Users\karim\OneDrive\Documents\Final projects\Werewolf-thing\FinalProject2641749\bin\Debug\net8.0\FinalProject2641749.deps.json
 C:\Users\karim\OneDrive\Documents\Final projects\Werewolf-thing\FinalProject2641749\bin\Debug\net8.0\FinalProject2641749.runtimeconfig.json
-C:\Users\karim\OneDrive\Documents\Final projects\Werewolf-thing\FinalProject2641749\bin\Debug\net8.0\FinalProject2641749.runtimeconfig.dev.json
 C:\Users\karim\OneDrive\Documents\Final projects\Werewolf-thing\FinalProject2641749\bin\Debug\net8.0\FinalProject2641749.dll
 C:\Users\karim\OneDrive\Documents\Final projects\Werewolf-thing\FinalProject2641749\bin\Debug\net8.0\FinalProject2641749.pdb
 C:\Users\karim\OneDrive\Documents\Final projects\Werewolf-thing\FinalProject2641749\obj\Debug\net8.0\FinalProject2641749.GeneratedMSBuildEditorConfig.editorconfig
@@ -28,4 +27,3 @@ C:\Users\karim\OneDrive\Documents\Final projects\Werewolf-thing\FinalProject2641
 C:\Users\karim\OneDrive\Documents\Final projects\Werewolf-thing\FinalProject2641749\obj\Debug\net8.0\FinalProject2641749.pdb
 C:\Users\karim\OneDrive\Documents\Final projects\Werewolf-thing\FinalProject2641749\obj\Debug\net8.0\FinalProject2641749.genruntimeconfig.cache
 C:\Users\karim\OneDrive\Documents\Final projects\Werewolf-thing\FinalProject2641749\obj\Debug\net8.0\ref\FinalProject2641749.dll
-C:\Users\karim\OneDrive\Documents\Final projects\Werewolf-thing\FinalProject2641749\obj\Debug\net8.0\FinalPro.6BD8BC25.Up2Date
