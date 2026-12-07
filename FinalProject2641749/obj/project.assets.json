@@ -13,11 +13,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\karim\\OneDrive\\Documents\\Final projects\\Werewolf-thing\\FinalProject2641749\\FinalProject2641749.csproj",
+      "projectUniqueName": "C:\\Users\\karim\\OneDrive\\Documents\\Werewolf-thing\\FinalProject2641749\\FinalProject2641749.csproj",
       "projectName": "FinalProject2641749",
-      "projectPath": "C:\\Users\\karim\\OneDrive\\Documents\\Final projects\\Werewolf-thing\\FinalProject2641749\\FinalProject2641749.csproj",
+      "projectPath": "C:\\Users\\karim\\OneDrive\\Documents\\Werewolf-thing\\FinalProject2641749\\FinalProject2641749.csproj",
       "packagesPath": "C:\\Users\\karim\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\karim\\OneDrive\\Documents\\Final projects\\Werewolf-thing\\FinalProject2641749\\obj\\",
+      "outputPath": "C:\\Users\\karim\\OneDrive\\Documents\\Werewolf-thing\\FinalProject2641749\\obj\\",
       "projectStyle": "PackageReference",
       "configFilePaths": [
         "C:\\Users\\karim\\AppData\\Roaming\\NuGet\\NuGet.Config"
