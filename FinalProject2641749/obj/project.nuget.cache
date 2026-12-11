@@ -1,8 +1,13 @@
 {
   "version": 2,
-  "dgSpecHash": "nKu7D1hBWnI=",
+  "dgSpecHash": "SxBd7rjUO04=",
   "success": true,
-  "projectFilePath": "C:\\Users\\2641749\\OneDrive - John Abbott College\\Classes\\Programming 1\\Semester 1\\Exercises\\FinalProject2641749\\FinalProject2641749.csproj",
-  "expectedPackageFiles": [],
+  "projectFilePath": "C:\\Users\\karim\\OneDrive\\Documents\\Werewolf-thing\\FinalProject2641749\\FinalProject2641749.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\karim\\.nuget\\packages\\microsoft.netcore.app.ref\\8.0.31\\microsoft.netcore.app.ref.8.0.31.nupkg.sha512",
+    "C:\\Users\\karim\\.nuget\\packages\\microsoft.windowsdesktop.app.ref\\8.0.31\\microsoft.windowsdesktop.app.ref.8.0.31.nupkg.sha512",
+    "C:\\Users\\karim\\.nuget\\packages\\microsoft.aspnetcore.app.ref\\8.0.31\\microsoft.aspnetcore.app.ref.8.0.31.nupkg.sha512",
+    "C:\\Users\\karim\\.nuget\\packages\\microsoft.netcore.app.host.win-x64\\8.0.31\\microsoft.netcore.app.host.win-x64.8.0.31.nupkg.sha512"
+  ],
   "logs": []
 }
